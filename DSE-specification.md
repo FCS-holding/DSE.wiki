@@ -10,10 +10,10 @@ This is the main page of DSE specifications
 > * Scenario 2: After running DSE once, user wants to add one more factor number to an existing parallel pragma.
 * We will still put the required Merlin passes in the Merlin compiler for now and directly launch mars_opt to use them.
 # Infrastructure overview
-![](https://github.com/falcon-computing/Merlin_DSE/blob/master/docs/images/system_diag.png)
+![](https://github.com/FCS-holding/DSE/blob/master/docs/images/system_diag.png)
 The figure shows the overall infrastructure abstraction. It is easy to be read and understood.
 
-![](https://github.com/falcon-computing/Merlin_DSE/blob/master/docs/images/system_struct.png)
+![](https://github.com/FCS-holding/DSE/blob/master/docs/images/system_struct.png)
 The figure shows the detail description of the infrastructure implementation. This could be a reference for developers.
 
 # Project organization
@@ -47,4 +47,4 @@ We are going to use Python packages to help testing.
  |Type checking	| mypy |
  | Version compatibility |	tox |
 # Detail Specifications
-[user guide and developer guide](https://falcon-computing.github.io/DSE/build/html/index.html)
+[user guide and developer guide](https://FCS-holding.github.io/DSE/build/html/index.html)
